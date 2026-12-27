@@ -11,11 +11,10 @@
 **Thematic tracks:** **Understand and Diagnose** (primary) · Explain and Explore · Support and Empower
 **Built with:** `javascript` · `html` · `css` · `canvas` · `svg` · `python` · `playwright` · `adaption` · `gemma-4-31b-it`
 
-**Links to add when the repo is created (not pushed by this handoff — pending the user's approval):**
-- GitHub repository: `https://github.com/hwj030917-dev/undercurrent` (suggested name; to be created and pushed by the user/next step)
-- Prototype / live demo: `https://hwj030917-dev.github.io/undercurrent/` (GitHub Pages from the same repo; the app also runs offline from `index.html`)
+**Links:**
+- GitHub repository: `https://github.com/hwj030917-dev/undercurrent`
+- Prototype / live demo: `https://hwj030917-dev.github.io/undercurrent/` (GitHub Pages from the `main` branch of the same repo; the app also runs offline from `index.html`)
 - Demo video: **not required** by ConstructEd. All screenshots in `docs/` (01–15) can be uploaded as gallery images.
-- Local package: `work/contests/constructed-ed-2026/`
 
 ---
 
@@ -138,8 +137,8 @@ Run the randomised pilot and re-estimate the likelihoods from real responses; gr
 `javascript`, `html`, `css`, `canvas`, `svg`, `python`, `playwright`, `adaption`, `gemma-4-31b-it`
 
 ### Try it out links
-- GitHub repository: `https://github.com/hwj030917-dev/undercurrent` *(to be created — this package has not been pushed)*
-- Live prototype: `https://hwj030917-dev.github.io/undercurrent/` *(GitHub Pages, same repo)*
+- GitHub repository: `https://github.com/hwj030917-dev/undercurrent` (public)
+- Live prototype: `https://hwj030917-dev.github.io/undercurrent/` (GitHub Pages, `main` branch)
 - Offline: open `index.html` · optional AI reader: `ADAPTION_API_KEY=… python3 tools/ai_server.py --port 8788`
 
 ### Additional information — AI use, credits, data
@@ -182,6 +181,6 @@ Run the randomised pilot and re-estimate the likelihoods from real responses; gr
 | In-person presentation / PT | none (judging Dec 29–31; public voting Dec 29–30 optional) | none needed |
 | AI use | “Usage of AI assistants and coding agents … is permitted. Disclosure of AI use is encouraged, and any mentions of AI usage will not affect judge perception or scoring.” | disclosed |
 | Required submission | **project write-up only** | this document |
-| Optional items | public GitHub repository · publicly accessible prototype · demonstration video (no length limit) | repo + prototype ready locally (not pushed); video optional, not made |
+| Optional items | public GitHub repository · publicly accessible prototype · demonstration video (no length limit) | repo pushed to GitHub, live GitHub Pages prototype; video optional, not made |
 | Prizes | $500 in cash: 1st $250 · 2nd $150 · 3rd $100 | — |
 | Judging | Problem clarity & significance 30% · Creativity & originality 25% · Quality of solution/prototype 25% · Depth of evaluation & planning 20% | mapped in the table above |

@@ -92,10 +92,10 @@
 | **해결책·프로토타입 품질 (25%)** | 오프라인 웹앱(의존성·네트워크 없음), 한/영, 모바일·인쇄, 로컬 프록시 선택형 AI 판독기, 자동 검사 70개 통과, 시드 재현 가능한 실험실, 스크린샷 01~15, 학급 지도. |
 | **평가·계획의 깊이 (20%)** | 2,000명 몬테카를로 연구와 절제 실험(적응 vs 무작위; 답+이유 vs 정답만), 종료 규칙 운용 특성, 33문장 AI 판독기 평가, 타당도 위협 명시, 주 결과를 ‘올바른 이유 비율’로 둔 무작위 파일럿 계획(`docs/evaluation.md`). |
 
-## 링크 (제출 시 채울 것 — 이번 핸드오프에서는 push·제출하지 않음)
+## 링크
 
-- GitHub 저장소(제안): `https://github.com/hwj030917-dev/undercurrent`
-- 라이브 데모(제안, GitHub Pages): `https://hwj030917-dev.github.io/undercurrent/`
+- GitHub 저장소: `https://github.com/hwj030917-dev/undercurrent`
+- 라이브 데모(GitHub Pages): `https://hwj030917-dev.github.io/undercurrent/`
 - 오프라인 실행: `index.html` 열기 · AI 판독기: `ADAPTION_API_KEY=… python3 tools/ai_server.py --port 8788`
 - 영상: ConstructEd는 **필수 아님**(없음). 갤러리 이미지는 `docs/`의 스크린샷 01~15와 `docs/eval-chart.png` 사용.
 

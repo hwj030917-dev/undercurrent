@@ -146,7 +146,7 @@ The suite fails on any console error, page error, external request, horizontal o
 
 - Written with an AI coding assistant (Claude) in the loop; every scenario, explanation and line of text was reviewed and edited by the author. ConstructEd permits AI assistants and says disclosure does not affect scoring.
 - The in-product AI reader is optional and uses free Adaption credits as described above. Runtime: no fonts, CDNs, trackers or libraries.
-- The author received free sponsor credits (Adaption 1,500; Prelint 510 — not used because it reviews GitHub PRs and this repo was not pushed; Tin $310 — needs a GitHub repo; ProjectAAL 405; Agentboxd Builder; Kariaa Pro). Nothing was paid for, no card was registered.
+- The author received free sponsor credits (Adaption 1,500; Prelint 510 — not used, it reviews GitHub PRs; Tin $310 — not used; ProjectAAL 405; Agentboxd Builder; Kariaa Pro). Nothing was paid for, no card was registered.
 
 ## References
 
