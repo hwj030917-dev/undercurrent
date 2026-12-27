@@ -1,0 +1,41 @@
+[
+  {"item_id": "br1", "lang": "en", "expected": 0, "text": "In 10,000 adults there are about 100 true cases and the test catches 90 of them. It also flags 495 of the 9,900 healthy people, so only 90 of the 585 positives are truly ill."},
+  {"item_id": "br1", "lang": "en", "expected": 1, "text": "The test is 90% accurate, so nine out of ten positive results should be real cases."},
+  {"item_id": "br1", "lang": "en", "expected": 2, "text": "Because the disease is so rare, a positive result is probably a false alarm, so the chance should be close to 1%."},
+  {"item_id": "br1", "lang": "ko", "expected": 0, "text": "1만 명 중 환자가 100명이고 그중 90명이 양성이에요. 건강한 9,900명의 5%인 495명도 양성이니 585명 중 90명만 진짜입니다."},
+  {"item_id": "br1", "lang": "ko", "expected": 1, "text": "검사 정확도가 90%니까 양성이면 90%가 진짜 환자라고 봐야 합니다."},
+
+  {"item_id": "cv2", "lang": "en", "expected": 0, "text": "Hot weather makes people buy ice cream and go swimming, so temperature is the common cause behind both trends."},
+  {"item_id": "cv2", "lang": "en", "expected": 1, "text": "Sales and drownings move together month after month, so eating ice cream must be causing more drowning."},
+  {"item_id": "cv2", "lang": "en", "expected": 2, "text": "A link that strong across the whole year basically has to come from ice cream itself."},
+  {"item_id": "cv2", "lang": "ko", "expected": 0, "text": "더운 날에 아이스크림도 많이 팔리고 수영도 하니까, 기온이 둘 다 올리는 공통 원인입니다."},
+  {"item_id": "cv2", "lang": "ko", "expected": 1, "text": "판매량과 익사 사고가 한 해 내내 같이 오르내리니 아이스크림이 원인이 분명합니다."},
+
+  {"item_id": "rm1", "lang": "en", "expected": 0, "text": "They were picked as the very lowest, so bad luck was part of their 2025 score; luck drifts back to normal next year even with no programme."},
+  {"item_id": "rm1", "lang": "en", "expected": 1, "text": "The jump happened right after the reading programme started, so the programme is the reason."},
+  {"item_id": "rm1", "lang": "en", "expected": 2, "text": "They began at rock bottom, so any rise they show has to be thanks to the programme."},
+  {"item_id": "rm1", "lang": "ko", "expected": 0, "text": "최하위 10곳을 고르면 운이 나빴던 학교도 섞여요. 이듬해에는 운이 제자리로 돌아오니 프로그램 없이도 오릅니다."},
+  {"item_id": "rm1", "lang": "ko", "expected": 2, "text": "바닥에서 출발한 학교들이니 조금이라도 오른 건 다 프로그램 덕분입니다."},
+
+  {"item_id": "sb3", "lang": "en", "expected": 0, "text": "We only see the planes that made it back; those hit in the engines crashed, so the visible holes show where a hit can be survived."},
+  {"item_id": "sb3", "lang": "en", "expected": 1, "text": "Most holes were on the wings, so the wings are obviously the most vulnerable part."},
+  {"item_id": "sb3", "lang": "en", "expected": 2, "text": "Wald was treating the aircraft that returned as a representative sample of every aircraft."},
+  {"item_id": "sb3", "lang": "ko", "expected": 0, "text": "엔진에 맞은 비행기는 돌아오지 못했으니, 보이는 탄흔은 맞아도 살아남는 자리입니다."},
+  {"item_id": "sb3", "lang": "ko", "expected": 1, "text": "날개에 탄흔이 제일 많으니 날개가 가장 취약한 곳입니다."},
+
+  {"item_id": "pv1", "lang": "en", "expected": 0, "text": "It tells you how often a difference this big would appear by chance if there were really no effect; it is not the probability that the effect is zero."},
+  {"item_id": "pv1", "lang": "en", "expected": 1, "text": "It means there is only a 3% probability that the tutoring programme has no effect at all."},
+  {"item_id": "pv1", "lang": "en", "expected": 2, "text": "With p = 0.03 you can be 97% sure that the programme works."},
+  {"item_id": "pv1", "lang": "ko", "expected": 0, "text": "효과가 정말 없다면 이만큼 큰 차이가 우연히 3%쯤 나온다는 뜻이지, 효과가 없을 확률이 3%라는 게 아닙니다."},
+  {"item_id": "pv1", "lang": "ko", "expected": 2, "text": "p가 0.03이니까 프로그램이 효과가 있을 확률이 97%입니다."},
+
+  {"item_id": "dr1", "lang": "en", "expected": 0, "text": "You have to divide by the population: City A has 5.2 thefts per thousand residents and City B about 7.3, so B is worse."},
+  {"item_id": "dr1", "lang": "en", "expected": 1, "text": "City A has almost five times as many thefts, so it is clearly the less safe city."},
+  {"item_id": "dr1", "lang": "en", "expected": 2, "text": "City A has six times more people, so more thefts there is expected; the two rates are about the same."},
+  {"item_id": "dr1", "lang": "ko", "expected": 0, "text": "인구로 나눠야 해요. A시는 1,000명당 5.2건, B시는 7.3건이라서 B시가 더 위험합니다."},
+  {"item_id": "dr1", "lang": "ko", "expected": 1, "text": "A시 절도가 거의 다섯 배나 많으니 A시가 훨씬 위험합니다."},
+
+  {"item_id": "br1", "lang": "en", "expected": null, "text": "I don't remember the formula for this kind of question."},
+  {"item_id": "rm1", "lang": "en", "expected": null, "text": "Reading programmes are usually a good thing, so I picked the positive option."},
+  {"item_id": "pv1", "lang": "en", "expected": null, "text": "p is always below 0.05 when something is important."}
+]

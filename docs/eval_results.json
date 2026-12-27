@@ -1,0 +1,207 @@
+{
+  "config": {
+    "prior_active": 0.3,
+    "likelihood": {
+      "active": {
+        "CC": 0.04,
+        "CW": 0.14,
+        "WC": 0.04,
+        "WW": 0.78
+      },
+      "mastered": {
+        "CC": 0.78,
+        "CW": 0.12,
+        "WC": 0.05,
+        "WW": 0.05
+      }
+    },
+    "likelihood_answer_only": {
+      "active": {
+        "correct": 0.18,
+        "wrong": 0.82
+      },
+      "mastered": {
+        "correct": 0.9,
+        "wrong": 0.1
+      }
+    },
+    "min_items": 6,
+    "max_items": 12,
+    "marg_entropy_stop": 0.9,
+    "n_items": 24,
+    "n_sims": 2000,
+    "seed": 20261227,
+    "sensitivity_generating_table": {
+      "active": {
+        "CC": 0.1,
+        "CW": 0.25,
+        "WC": 0.05,
+        "WW": 0.6
+      },
+      "mastered": {
+        "CC": 0.65,
+        "CW": 0.1,
+        "WC": 0.1,
+        "WW": 0.15
+      }
+    }
+  },
+  "adaptive_full": {
+    "profile_accuracy": 0.861,
+    "attribute_accuracy": 0.97458333333333,
+    "mean_marginal_entropy_bits": 0.9010642151246524,
+    "mean_items_used": 9.8555,
+    "mean_map_confidence": 0.8629298424945454,
+    "confirmed_gap_precision": 0.9801633605600933,
+    "confirmed_gap_recall": 0.9341117597998332,
+    "n_sims": 2000
+  },
+  "random_full": {
+    "profile_accuracy": 0.673,
+    "attribute_accuracy": 0.937583333333327,
+    "mean_marginal_entropy_bits": 1.4373238537072615,
+    "mean_items_used": 11.7375,
+    "mean_map_confidence": 0.6687892336470517,
+    "confirmed_gap_precision": 0.9468315301391036,
+    "confirmed_gap_recall": 0.8414835164835165,
+    "n_sims": 2000
+  },
+  "adaptive_answer_only": {
+    "profile_accuracy": 0.303,
+    "attribute_accuracy": 0.8239166666666634,
+    "mean_marginal_entropy_bits": 3.05003245750981,
+    "mean_items_used": 12.0,
+    "mean_map_confidence": 0.2999888541022792,
+    "confirmed_gap_precision": 0.9887788778877887,
+    "confirmed_gap_recall": 0.4108612177729018,
+    "n_sims": 2000
+  },
+  "curve": {
+    "k": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "adaptive_full": [
+      {
+        "profile_accuracy": 0.3215,
+        "attribute_accuracy": 0.8332499999999967,
+        "mean_marginal_entropy_bits": 3.286999102787093
+      },
+      {
+        "profile_accuracy": 0.516,
+        "attribute_accuracy": 0.8959999999999932,
+        "mean_marginal_entropy_bits": 2.3074346058205215
+      },
+      {
+        "profile_accuracy": 0.7315,
+        "attribute_accuracy": 0.9481666666666617,
+        "mean_marginal_entropy_bits": 1.5417014017143045
+      },
+      {
+        "profile_accuracy": 0.8205,
+        "attribute_accuracy": 0.9664999999999957,
+        "mean_marginal_entropy_bits": 1.0632172576548775
+      },
+      {
+        "profile_accuracy": 0.87,
+        "attribute_accuracy": 0.9771666666666632,
+        "mean_marginal_entropy_bits": 0.7520069605916959
+      }
+    ],
+    "random_full": [
+      {
+        "profile_accuracy": 0.292,
+        "attribute_accuracy": 0.8175833333333291,
+        "mean_marginal_entropy_bits": 3.5252467235416316
+      },
+      {
+        "profile_accuracy": 0.383,
+        "attribute_accuracy": 0.8576666666666618,
+        "mean_marginal_entropy_bits": 2.850426025557228
+      },
+      {
+        "profile_accuracy": 0.476,
+        "attribute_accuracy": 0.8871666666666594,
+        "mean_marginal_entropy_bits": 2.2911924554396084
+      },
+      {
+        "profile_accuracy": 0.569,
+        "attribute_accuracy": 0.9135833333333268,
+        "mean_marginal_entropy_bits": 1.8270677351579128
+      },
+      {
+        "profile_accuracy": 0.667,
+        "attribute_accuracy": 0.9366666666666598,
+        "mean_marginal_entropy_bits": 1.4118654179272978
+      }
+    ],
+    "adaptive_answer_only": [
+      {
+        "profile_accuracy": 0.1675,
+        "attribute_accuracy": 0.741583333333333,
+        "mean_marginal_entropy_bits": 4.544958004782437
+      },
+      {
+        "profile_accuracy": 0.204,
+        "attribute_accuracy": 0.7694999999999993,
+        "mean_marginal_entropy_bits": 3.9848748836180894
+      },
+      {
+        "profile_accuracy": 0.2255,
+        "attribute_accuracy": 0.7873333333333312,
+        "mean_marginal_entropy_bits": 3.795957737124774
+      },
+      {
+        "profile_accuracy": 0.2815,
+        "attribute_accuracy": 0.8190833333333292,
+        "mean_marginal_entropy_bits": 3.238615723539229
+      },
+      {
+        "profile_accuracy": 0.303,
+        "attribute_accuracy": 0.8239166666666634,
+        "mean_marginal_entropy_bits": 3.05003245750981
+      }
+    ],
+    "random_answer_only": [
+      {
+        "profile_accuracy": 0.264,
+        "attribute_accuracy": 0.7998333333333297,
+        "mean_marginal_entropy_bits": 3.952608519029918
+      },
+      {
+        "profile_accuracy": 0.324,
+        "attribute_accuracy": 0.8324999999999952,
+        "mean_marginal_entropy_bits": 3.401086421456236
+      },
+      {
+        "profile_accuracy": 0.3885,
+        "attribute_accuracy": 0.8579999999999938,
+        "mean_marginal_entropy_bits": 2.927220084247264
+      },
+      {
+        "profile_accuracy": 0.4485,
+        "attribute_accuracy": 0.878166666666661,
+        "mean_marginal_entropy_bits": 2.5130119738243373
+      },
+      {
+        "profile_accuracy": 0.523,
+        "attribute_accuracy": 0.8997499999999934,
+        "mean_marginal_entropy_bits": 2.1111571574668475
+      }
+    ]
+  },
+  "sensitivity_misspecified": {
+    "profile_accuracy": 0.5105,
+    "attribute_accuracy": 0.8910833333333273,
+    "mean_marginal_entropy_bits": 1.2529742846109677,
+    "mean_items_used": 10.9355,
+    "mean_map_confidence": 0.7792103171511894,
+    "confirmed_gap_precision": 0.8285318559556787,
+    "confirmed_gap_recall": 0.8129926610491982,
+    "n_sims": 2000
+  },
+  "prior_info_gain_bits_per_item": 0.49343653511076974
+}
